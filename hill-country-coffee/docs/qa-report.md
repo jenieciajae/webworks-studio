@@ -3,10 +3,10 @@
 **WebWorks Studio**  
 **Week 15: Test, Refine & Deliver — Quality Assurance**
 
-**Student:** [Your Name]  
-**Test Date:** [Date]  
-**Live Site URL:** [Paste the published GitHub Pages URL]  
-**Repository URL:** [Paste the Hill Country Coffee GitHub repository/folder URL]
+**Student:** Jeniecia  
+**Test Date:** 12/2/2026
+**Live Site URL:** (https://jenieciajae.github.io/webworks-studio/)  
+**Repository URL:** (https://github.com/jenieciajae/webworks-studio/tree/main/hill-country-coffee)
 
 ---
 
