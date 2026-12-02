@@ -22,7 +22,7 @@ Hill Country Coffee is an independent coffee company based in Central Texas that
 **GitHub Pages URL:**  
 (https://github.com/jenieciajae/webworks-studio/tree/main/hill-country-coffee)
 
-Test this URL before submitting.
+(https://jenieciajae.github.io/webworks-studio/)
 
 ---
 
@@ -38,13 +38,13 @@ Update this section using your Week 13 MVP.
 
 ### In Progress
 
-- [ ] Continue developing the approved website design and responsive layouts.
-- [ ] Review content, navigation, accessibility, and functionality.
+- [X ] Continue developing the approved website design and responsive layouts.
+- [X ] Review content, navigation, accessibility, and functionality.
 
 ### Known Issues / Dependencies
 
-- [ ] Confirmed café addresses, hours, and contact information are still needed.
-- [ ] Menu prices, descriptions, dietary information, final logo, and photography may still be needed.
+- [X ] Confirmed café addresses, hours, and contact information are still needed.
+- [X ] Menu prices, descriptions, dietary information, final logo, and photography may still be needed.
 
 ### Intentionally Deferred / Out of Scope
 
@@ -111,3 +111,6 @@ Before submitting:
 - [X] Backlog status is current.
 - [X] The published GitHub Pages site works.
 - [x] Known issues are documented above.
+
+## Week 15
+[QA Report](docs/qa-report.md)
